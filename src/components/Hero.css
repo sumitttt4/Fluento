@@ -1,0 +1,113 @@
+.hero {
+  padding: 8rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  right: -200px;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(126, 182, 255, 0.1), rgba(178, 146, 255, 0.1));
+  z-index: -1;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -200px;
+  left: -200px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255, 180, 220, 0.1), rgba(178, 146, 255, 0.1));
+  z-index: -1;
+}
+
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.subheadline {
+  font-size: 2.4rem;
+  color: #1D3557; /* Muted deep blue */
+  margin-bottom: 4rem;
+}
+
+.highlight {
+  color: #14B8A6; /* Modern turquoise */
+}
+
+.waitlist-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+.waitlist-form input {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  font-size: 1.6rem;
+  border: 2px solid #eee;
+  border-radius: 50px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.waitlist-form input:focus {
+  border-color: var(--primary-purple);
+}
+
+@media (max-width: 900px) {
+  .hero .container {
+    flex-direction: column;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .waitlist-form {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .waitlist-form {
+    flex-direction: column;
+  }
+}

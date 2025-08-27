@@ -1,0 +1,18 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="40" cy="40" r="40" fill="url(#paint0_linear)" fill-opacity="0.2"/>
+  <path d="M26 26C26 23.7909 27.7909 22 30 22H50C52.2091 22 54 23.7909 54 26V54C54 56.2091 52.2091 58 50 58H30C27.7909 58 26 56.2091 26 54V26Z" fill="white" stroke="url(#paint1_linear)" stroke-width="2"/>
+  <path d="M32 32L48 32" stroke="#7EB6FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 40L42 40" stroke="#B292FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 48L38 48" stroke="#FFB4DC" stroke-width="2" stroke-linecap="round"/>
+  
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7EB6FF"/>
+      <stop offset="1" stop-color="#B292FF"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="26" y1="22" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7EB6FF"/>
+      <stop offset="1" stop-color="#B292FF"/>
+    </linearGradient>
+  </defs>
+</svg>

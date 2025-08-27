@@ -1,0 +1,107 @@
+:root {
+  --primary-blue: #7EB6FF;
+  --primary-purple: #B292FF;
+  --primary-pink: #FFB4DC;
+  --text-dark: #333333;
+  --text-medium: #666666;
+  --text-light: #999999;
+  --background: #FFFFFF;
+  --radius-small: 12px;
+  --radius-medium: 24px;
+  --radius-large: 36px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', 'Poppins', sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  color: #22223b; /* Deep slate blue for readability */
+  background-color: var(--background);
+  overflow-x: hidden;
+  padding-top: 80px; /* Add space for fixed navbar */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Headings with accent gradient and good contrast */
+h1, h2, h3 {
+  line-height: 1.2;
+  font-weight: 800;
+  color: #22223b;
+}
+
+h1 {
+  font-size: 5.6rem;
+  margin-bottom: 2rem;
+  color: #0B1221; /* Dark navy */
+}
+
+h2 {
+  font-size: 4rem;
+  margin-bottom: 4rem;
+  text-align: center;
+  color: #3d5a80;
+}
+
+h3 {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  color: #4f4a8a;
+}
+
+/* Paragraphs with slightly lighter color for contrast */
+p {
+  margin-bottom: 2rem;
+  color: #44446b;
+}
+
+button, .cta-button {
+  padding: 1.5rem 3rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  background: #0046FF; /* Deep royal blue */
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 8px rgba(0, 70, 255, 0.2);
+}
+
+button:hover, .cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 70, 255, 0.3);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  html {
+    font-size: 56.25%; /* 1rem = 9px */
+  }
+}
+
+@media (max-width: 600px) {
+  html {
+    font-size: 50%; /* 1rem = 8px */
+  }
+}
